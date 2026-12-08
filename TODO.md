@@ -53,6 +53,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; no logo clause found on https://www.bang-olufsen.com/en/ca/legal (terms of use PDF unreadable); logo from the site header https://images.ctfassets.net/8cd2csgvqd3m/5JjNuV0i5NyE2T8tgBpD9R/05537cd0d7c3373c1a79bc7bb7622a70/primary-logo-white.svg (dark card); a/s per usual legal form, footer says only Bang & Olufsen
 - **SDK `^0.16.0`** (2026-11-04, migration wave 8): it adds the ai, tts and
   music types; no effect here (`poll_frequency` unused, the devices carry
   `should_poll: false`). Every feature already had a numeric `min` and `max`

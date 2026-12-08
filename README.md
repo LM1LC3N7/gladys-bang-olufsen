@@ -104,3 +104,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 Apache-2.0, see [LICENSE](LICENSE). Third-party notices (mozart-api, MIT):
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Bang & Olufsen and its logo are trademarks of Bang & Olufsen a/s. This integration is unofficial and is not affiliated with, endorsed or sponsored by Bang & Olufsen a/s.

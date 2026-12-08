@@ -173,3 +173,5 @@ Les endpoints et les modèles sont portés en JavaScript depuis
 publié par Bang & Olufsen. Bang & Olufsen, Beosound, Beolab, Beovision,
 Beoconnect et BeoLink sont des marques de Bang & Olufsen, citées seulement
 pour nommer les produits compatibles.
+
+Bang & Olufsen et son logo sont des marques de Bang & Olufsen a/s. Cette intégration est non officielle, sans lien avec Bang & Olufsen a/s ni approuvée par Bang & Olufsen a/s.

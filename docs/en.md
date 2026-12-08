@@ -162,3 +162,5 @@ The endpoints and models are ported to JavaScript from
 published by Bang & Olufsen. Bang & Olufsen, Beosound, Beolab, Beovision,
 Beoconnect and BeoLink are trademarks of Bang & Olufsen, used only to name
 the compatible products.
+
+Bang & Olufsen and its logo are trademarks of Bang & Olufsen a/s. This integration is unofficial and is not affiliated with, endorsed or sponsored by Bang & Olufsen a/s.
