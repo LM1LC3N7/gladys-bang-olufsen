@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice: the holder name is now the one shown on the official site (Bang & Olufsen)
+
 ## [0.1.5] - 2026-12-08
 
 ### Changed

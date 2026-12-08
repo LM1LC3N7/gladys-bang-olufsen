@@ -212,3 +212,4 @@ up to date at the end of every milestone.
   merged into one (last configuration, "connected" if any was).
 - The reading of a deleted device is kept (created again right after: not
   read before the interval).
+- 2026-12-08 — Trademark holder: "Bang & Olufsen" (footer © Bang & Olufsen 2026 on https://www.bang-olufsen.com/en/dk); "a/s" not read, dropped.

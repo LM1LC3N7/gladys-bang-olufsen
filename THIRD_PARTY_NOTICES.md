@@ -51,4 +51,4 @@ The structure of the app (polling and backoff, command queue and budget,
 `/data` store, handler wiring) follows this integration of the same author,
 under the Apache License 2.0 of this repository.
 
-Bang & Olufsen and its logo are trademarks of Bang & Olufsen a/s. This integration is unofficial and is not affiliated with, endorsed or sponsored by Bang & Olufsen a/s.
+Bang & Olufsen and its logo are trademarks of Bang & Olufsen. This integration is unofficial and is not affiliated with, endorsed or sponsored by Bang & Olufsen.
